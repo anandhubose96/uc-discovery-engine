@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/raw/_*.html
+data/raw/_*.json
+data/raw/
+data/processed/normalized.jsonl
+data/processed/themed.jsonl
+data/processed/theme_mapping.json
+data/processed/themed_canonical.jsonl
+data/processed/theme_summary.json
+data/processed/research_questions.json
+golden_set/
+logs_theme_extraction.txt

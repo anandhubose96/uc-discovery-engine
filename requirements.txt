@@ -1,0 +1,9 @@
+# Runtime deps for the deployed dashboard (app/streamlit_app.py).
+# Streamlit Community Cloud installs this file, so it is kept to what the
+# dashboard actually imports: the UI, the dataframe layer, and the two model
+# SDKs used by the live Q&A tab (Gemini primary, Anthropic fallback).
+# The data collectors need more — see requirements-collectors.txt.
+streamlit==1.40.1
+pandas==2.2.3
+google-genai==3.6.1
+anthropic==0.40.0

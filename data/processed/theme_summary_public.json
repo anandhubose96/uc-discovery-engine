@@ -1,0 +1,418 @@
+{
+  "total_items_analyzed": 3389,
+  "total_themes": 13,
+  "themes": {
+    "customer_support_poor": {
+      "count": 770,
+      "negative_share": 0.888,
+      "opportunity_score": 684.0,
+      "signal_breakdown": {
+        "negative": 684,
+        "neutral": 35,
+        "positive": 23,
+        "unclear": 28
+      },
+      "stage_breakdown": {
+        "during_service": 161,
+        "post_service": 410,
+        "repeat_decision": 18,
+        "pre_booking": 176,
+        "unclear": 5
+      },
+      "source_breakdown": {
+        "play_store": 464,
+        "app_store": 15,
+        "consumer_complaints": 246,
+        "youtube": 45
+      },
+      "outside_app_mention_count": 33,
+      "example_quotes": [
+        "Technician arrives and asked for extra money which is not mentioned in booking.",
+        "The online support for queries raised could be better",
+        "promised next day but delayed by 2 days, wanted to connect with an agent but only ai reply.",
+        "Just Hireing House keeping for 1000rs will do better then this Team.",
+        "contact details including Vadodara's mobile number is not shared, so how to contact them"
+      ]
+    },
+    "service_quality_inconsistent": {
+      "count": 741,
+      "negative_share": 0.862,
+      "opportunity_score": 639.0,
+      "signal_breakdown": {
+        "negative": 639,
+        "neutral": 37,
+        "positive": 54,
+        "unclear": 11
+      },
+      "stage_breakdown": {
+        "during_service": 219,
+        "post_service": 434,
+        "repeat_decision": 33,
+        "pre_booking": 44,
+        "unclear": 11
+      },
+      "source_breakdown": {
+        "play_store": 416,
+        "app_store": 15,
+        "consumer_complaints": 251,
+        "youtube": 59
+      },
+      "outside_app_mention_count": 47,
+      "example_quotes": [
+        "Technician arrives and asked for extra money which is not mentioned in booking.",
+        "promised next day but delayed by 2 days, wanted to connect with an agent but only ai reply.",
+        "Extremely bad experience in Painting and AC servicing.",
+        "most worst work at Siliguri Urban company",
+        "Just Hireing House keeping for 1000rs will do better then this Team."
+      ]
+    },
+    "price_and_fees_concerns": {
+      "count": 708,
+      "negative_share": 0.799,
+      "opportunity_score": 566.0,
+      "signal_breakdown": {
+        "negative": 566,
+        "neutral": 68,
+        "positive": 57,
+        "unclear": 17
+      },
+      "stage_breakdown": {
+        "during_service": 158,
+        "pre_booking": 218,
+        "post_service": 281,
+        "repeat_decision": 48,
+        "unclear": 3
+      },
+      "source_breakdown": {
+        "play_store": 480,
+        "app_store": 9,
+        "consumer_complaints": 150,
+        "youtube": 69
+      },
+      "outside_app_mention_count": 64,
+      "example_quotes": [
+        "Technician arrives and asked for extra money which is not mentioned in booking.",
+        "final amount not shown",
+        "There is so much price hike.. Extreme... Not happy...",
+        "it's better to go nearest tv repair shop my repair done at price 1000/- urdan company shared estimate of 5000/-",
+        "Just Hireing House keeping for 1000rs will do better then this Team."
+      ]
+    },
+    "professional_conduct_negative": {
+      "count": 565,
+      "negative_share": 0.958,
+      "opportunity_score": 541.0,
+      "signal_breakdown": {
+        "neutral": 10,
+        "negative": 541,
+        "unclear": 11,
+        "positive": 3
+      },
+      "stage_breakdown": {
+        "unclear": 12,
+        "post_service": 265,
+        "during_service": 222,
+        "pre_booking": 56,
+        "repeat_decision": 10
+      },
+      "source_breakdown": {
+        "play_store": 247,
+        "app_store": 9,
+        "consumer_complaints": 275,
+        "youtube": 34
+      },
+      "outside_app_mention_count": 23,
+      "example_quotes": [
+        "workers ko bohot satate ye log",
+        "worst app very disappointed unprofessional level insta help",
+        "Tarin you maids to be a little polite and also give a basic salutation upon visiting us",
+        "worst company service & excutives",
+        "kind of bait and switch tactic. worst experience and highly unprofessional"
+      ]
+    },
+    "professional_no_show_or_delay": {
+      "count": 490,
+      "negative_share": 0.959,
+      "opportunity_score": 470.0,
+      "signal_breakdown": {
+        "negative": 470,
+        "neutral": 14,
+        "positive": 5,
+        "unclear": 1
+      },
+      "stage_breakdown": {
+        "post_service": 90,
+        "pre_booking": 203,
+        "during_service": 191,
+        "repeat_decision": 6
+      },
+      "source_breakdown": {
+        "play_store": 333,
+        "app_store": 14,
+        "consumer_complaints": 134,
+        "youtube": 9
+      },
+      "outside_app_mention_count": 31,
+      "example_quotes": [
+        "promised next day but delayed by 2 days, wanted to connect with an agent but only ai reply.",
+        "Cannot rely on the booking. Once the worker called me 30mins before the booking and told they can't come",
+        "do your word fast at list jitna normal kaam hota hai jharu pocha bartan complete to karo .time se",
+        "water filter Time to deliver with pek delay post oder 7 day I am not satisfied",
+        "Last minute cancelling not acceptable for the Opted insta help persons"
+      ]
+    },
+    "booking_app_friction": {
+      "count": 487,
+      "negative_share": 0.669,
+      "opportunity_score": 326.0,
+      "signal_breakdown": {
+        "negative": 326,
+        "neutral": 68,
+        "positive": 51,
+        "unclear": 42
+      },
+      "stage_breakdown": {
+        "post_service": 94,
+        "pre_booking": 308,
+        "during_service": 52,
+        "repeat_decision": 24,
+        "unclear": 9
+      },
+      "source_breakdown": {
+        "play_store": 324,
+        "app_store": 10,
+        "consumer_complaints": 97,
+        "youtube": 56
+      },
+      "outside_app_mention_count": 9,
+      "example_quotes": [
+        "most worst work at Siliguri Urban company",
+        "Cannot rely on the booking. Once the worker called me 30mins before the booking and told they can't come",
+        "App is not working, stuck at fetching the location on the very first page.",
+        "worst app very disappointed unprofessional level insta help",
+        "The worst app, slots are never available for insta help service."
+      ]
+    },
+    "refund_and_warranty_issues": {
+      "count": 287,
+      "negative_share": 0.948,
+      "opportunity_score": 272.0,
+      "signal_breakdown": {
+        "negative": 272,
+        "positive": 4,
+        "neutral": 6,
+        "unclear": 5
+      },
+      "stage_breakdown": {
+        "post_service": 231,
+        "pre_booking": 32,
+        "during_service": 19,
+        "repeat_decision": 5
+      },
+      "source_breakdown": {
+        "play_store": 122,
+        "app_store": 4,
+        "consumer_complaints": 150,
+        "youtube": 11
+      },
+      "outside_app_mention_count": 17,
+      "example_quotes": [
+        "these people don't come for filter replacement under warranty easily",
+        "not a single technician has even visited my home from pastt 3 week.worst service",
+        "cleaning agent scheduled time pe aayi nhi....phir maine cancel Kara order...phir inhone paise refund nhi kare",
+        "refund not received ₹300.",
+        "my money was deducted. The customer service is horrible and I haven't received my refund"
+      ]
+    },
+    "switched_to_alternative": {
+      "count": 174,
+      "negative_share": 0.816,
+      "opportunity_score": 142.0,
+      "signal_breakdown": {
+        "negative": 142,
+        "positive": 14,
+        "neutral": 7,
+        "unclear": 11
+      },
+      "stage_breakdown": {
+        "post_service": 57,
+        "pre_booking": 49,
+        "during_service": 20,
+        "repeat_decision": 41,
+        "unclear": 7
+      },
+      "source_breakdown": {
+        "play_store": 115,
+        "app_store": 2,
+        "consumer_complaints": 12,
+        "youtube": 45
+      },
+      "outside_app_mention_count": 109,
+      "example_quotes": [
+        "it's better to go nearest tv repair shop my repair done at price 1000/- urdan company shared estimate of 5000/-",
+        "Just Hireing House keeping for 1000rs will do better then this Team.",
+        "snabbit is far far better",
+        "suggested getting the actual repair work done from an outside service provider. Then what is the point",
+        "maids are only interested in sharing sob stories and begging for ratings"
+      ]
+    },
+    "other_misc": {
+      "count": 297,
+      "negative_share": 0.337,
+      "opportunity_score": 100.0,
+      "signal_breakdown": {
+        "unclear": 77,
+        "positive": 84,
+        "negative": 100,
+        "neutral": 36
+      },
+      "stage_breakdown": {
+        "unclear": 67,
+        "pre_booking": 63,
+        "post_service": 85,
+        "repeat_decision": 29,
+        "during_service": 53
+      },
+      "source_breakdown": {
+        "play_store": 136,
+        "app_store": 6,
+        "consumer_complaints": 29,
+        "youtube": 126
+      },
+      "outside_app_mention_count": 8,
+      "example_quotes": [
+        "sare muskil karde asaan, pal bhar main",
+        "Amazing system built with professional partners available for all home services.",
+        "never gonna rebook again!",
+        "Extent manegement",
+        "there should be a cheaper option option for only toilet cleaning"
+      ]
+    },
+    "service_quality_positive": {
+      "count": 981,
+      "negative_share": 0.027,
+      "opportunity_score": 26.0,
+      "signal_breakdown": {
+        "positive": 888,
+        "neutral": 41,
+        "negative": 26,
+        "unclear": 26
+      },
+      "stage_breakdown": {
+        "during_service": 161,
+        "post_service": 643,
+        "pre_booking": 68,
+        "repeat_decision": 74,
+        "unclear": 35
+      },
+      "source_breakdown": {
+        "play_store": 889,
+        "app_store": 12,
+        "consumer_complaints": 8,
+        "youtube": 72
+      },
+      "outside_app_mention_count": 5,
+      "example_quotes": [
+        "Excellent service! The AC technicians were punctual, professional, and cooperative.",
+        "Service providers received till now were professional and very helpful.",
+        "I am extremely satisfied with the service provided by Mrs. Nijmina Begum!",
+        "very good service l",
+        "Very Good experience with the team"
+      ]
+    },
+    "professional_conduct_positive": {
+      "count": 262,
+      "negative_share": 0.092,
+      "opportunity_score": 24.0,
+      "signal_breakdown": {
+        "neutral": 4,
+        "positive": 233,
+        "negative": 24,
+        "unclear": 1
+      },
+      "stage_breakdown": {
+        "unclear": 5,
+        "during_service": 83,
+        "post_service": 150,
+        "pre_booking": 11,
+        "repeat_decision": 13
+      },
+      "source_breakdown": {
+        "play_store": 243,
+        "app_store": 6,
+        "consumer_complaints": 4,
+        "youtube": 9
+      },
+      "outside_app_mention_count": 3,
+      "example_quotes": [
+        "Urban company not only treats the customers right but also its workers.",
+        "Service providers received till now were professional and very helpful.",
+        "very experienced workers ...they identified problem properly.",
+        "bahut hi khubsurat body massage hua Haibanda bhoti careful tha",
+        "For any future work at my home, you are the only one I will call."
+      ]
+    },
+    "off_topic_or_inquiry": {
+      "count": 306,
+      "negative_share": 0.059,
+      "opportunity_score": 18.0,
+      "signal_breakdown": {
+        "positive": 53,
+        "neutral": 62,
+        "unclear": 173,
+        "negative": 18
+      },
+      "stage_breakdown": {
+        "post_service": 60,
+        "during_service": 15,
+        "pre_booking": 142,
+        "repeat_decision": 3,
+        "unclear": 86
+      },
+      "source_breakdown": {
+        "play_store": 46,
+        "app_store": 1,
+        "consumer_complaints": 11,
+        "youtube": 248
+      },
+      "outside_app_mention_count": 4,
+      "example_quotes": [
+        "Excellent work done by geyser service providers",
+        "explaining of work to be done about Waching machines is really worth and we r pleased",
+        "Add a service for just floor cleaning of 2,3 or 4bhk.",
+        "It would be good; if they come into the tiles laying and cement works",
+        "In this app can you please add cooking for food options is best for users"
+      ]
+    },
+    "satisfied_no_repeat_need_yet": {
+      "count": 84,
+      "negative_share": 0.024,
+      "opportunity_score": 2.0,
+      "signal_breakdown": {
+        "positive": 74,
+        "negative": 2,
+        "unclear": 7,
+        "neutral": 1
+      },
+      "stage_breakdown": {
+        "post_service": 40,
+        "during_service": 7,
+        "pre_booking": 14,
+        "repeat_decision": 23
+      },
+      "source_breakdown": {
+        "play_store": 69,
+        "consumer_complaints": 1,
+        "youtube": 14
+      },
+      "outside_app_mention_count": 0,
+      "example_quotes": [
+        "Good service over all .may be I ll change rating after few services",
+        "the service person in well expertised",
+        "10/10, highly recommend",
+        "Urbanclap company is doing a great job very good and keep it up",
+        "she is very good 👍"
+      ]
+    }
+  }
+}
